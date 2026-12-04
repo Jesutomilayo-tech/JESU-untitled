@@ -1,0 +1,137 @@
+<html>
+
+<head>
+    <title>Group 2 COS 107 Project</title>
+</head>
+
+<body style="margin: 15px;">
+    <h1>INTRODUCTION TO HTML</h1>
+    <hr>
+    <div id="video">
+        <h2 style="text-decoration: underline;">Audio and Video elements</h2>
+        <h3 style="text-decoration: underline;">Video Element</h3>
+z        <p>The HTML video element, written as <code>&lt;video&gt;</code>, embeds a video directly in a web page so visitors can watch it without needing to leave the page. A video file is usually specified with a nested <code>&lt;source&gt;</code> element, whose <code>src</code> attribute gives the file path. Adding the <code>controls</code> attribute displays playback controls that let visitors play, pause, adjust the volume, and, when supported, view the video in full screen. Text inside the video element can also be shown if the browser does not support video playback.</p>
+        <video style="height: 11rem; width: 17rem; margin-top: -20px;" controls>
+            <source src="./video.mp4">
+        </video>
+        <h3 style="text-decoration: underline;">Audio Element</h3>
+        <p>The HTML audio element, written as <code>&lt;audio&gt;</code>, adds sound, speech, or music to a web page. Like the video element, it can use a nested <code>&lt;source&gt;</code> element to specify the audio file and its format. The <code>controls</code> attribute displays a player that lets visitors start or pause playback and change the volume. Audio can be used for music, interviews, podcasts, and other recordings, and fallback text can help visitors whose browsers do not support the element.</p>
+        <audio controls>
+            <source src="./Zaylevelten-Guap-Up.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+    </div>
+    <hr>
+    <h2 style="text-decoration: underline;">Internal Linking</h2>
+    <p>Internal linking connects pages within the same website and can also take a visitor directly to a specific section of a page. An internal link is written with the HTML anchor element, <code>&lt;a&gt;</code>, and its <code>href</code> attribute specifies the destination. For example, <code>&lt;a href="#Table"&gt;Go to Table&lt;/a&gt;</code> links to the element whose <code>id</code> is <code>Table</code>. The part after the # must match the destination's <code>id</code>, so clicking the link takes the visitor to that section. Internal links help people navigate a website and find related information more easily.</p>
+    <a href="#video">Go to Audio and Video elements </a> <br>
+    <a href="#Table">Go to Table </a> <br>
+    <a href="#Semantic">Go to HTML Semantic Tags </a> <br>
+    <a href="#HTML">Go to HTML Forms </a> <br>
+    <a href="#Entities">Go to HTML Entities </a>
+    <hr>
+    <div id="Table">
+        <h2 style="text-decoration: underline;">Table</h2>
+        <!-- Add vertical line to the table -->
+        <table border="1">
+            <tr>
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Matric Number</th>
+                <th>Department</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Adelanwa Jesutomilayo Joseph</td>
+                <td>26/0150</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Adeniji Uthman</td>
+                <td>26/0291</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Adeleke Victor</td>
+                <td>26/1851</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Adeleji Lewis Oluwwafirefunmi</td>
+                <td>26/0112</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ademola Oluwadabira Daniel</td>
+                <td>26/0112</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Adedokun Olugbenga Goodluck</td>
+                <td>26/0271</td>
+                <td>Software Engineering</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Adegule Oluwasina-ayomi Marvelous</td>
+                <td>26/0160</td>
+                <td>Software Engineering</td>
+            </tr>
+
+        </table>
+    </div>
+    <hr>
+
+    <div id="HTML">
+        <h2 style="text-decoration: underline;">HTML Forms</h2>
+        <form>
+            <label>Full name</label>
+            <input type="text" placeholder="Adelanwa Jesutomilayo" style="padding: 10px;"> <br></br>
+            <label>Gmail</label>
+            <input type="email" placeholder="example@gmail.com" style="padding: 10px; margin-left: 2px;"> <br></br>
+            <label>Password</label>
+            <input type="text" placeholder="09876543217" style="padding: 10px;"> <br></br>
+            <button>SUMBIT!</button> <br></br>
+        </form>
+    </div>
+    <hr>
+    <div id="Semantic">
+    <h2 style="text-decoration: underline;">HTML Semantic Tags</h2>
+    <h2>are HTML tags whose names clearly describe both their meaning and the role of the content inside them to browsers, developers, search engines, and assistive technologies.</h2>
+    <p style="font-weight: bold;">Examples are;</p>
+    <h2>Article Tag</h2>
+    <p><code>&lt;article&gt;...&lt;/article&gt;</code></p>
+    <p>The <code>article</code> element contains a complete, self-contained piece of content that can be understood on its own, even when it is shared or displayed outside the page where it first appeared. Common examples include a news story, blog post, product review, or forum post. An article can also have its own heading, author information, and publication date.</p>
+    <h2>nav tag</h2>
+    <p><code>&lt;nav&gt;...&lt;/nav&gt;</code></p>
+    <p>The <code>nav</code> element groups the most important links that help visitors move around a website or to different parts of a page. It is often used for a main menu, a table of contents, or a set of links to related pages. Not every group of links needs a <code>nav</code> element; it is best reserved for significant navigation areas.</p>
+    <h2>footer</h2>
+    <p><code>&lt;footer&gt;...&lt;/footer&gt;</code></p>
+    <p>The <code>footer</code> element contains information about the page or the section it belongs to. It often appears at the bottom of a page and may include copyright details, contact information, the author’s name, or links to related documents. A page can have one main footer, and individual sections or articles can also have their own footer when appropriate.</p>
+    <h2>section Tag</h2>
+    <p><code>&lt;section&gt;...&lt;/section&gt;</code></p>
+    <p>The <code>section</code> element groups together content that shares a common topic or purpose, such as a chapter, a group of features, or a section of a report. A section usually has its own heading so readers can understand what the content is about. Use it to organize related content, rather than just as a general container for styling.</p>
+    </div>
+    <hr>
+    <div id="Entities">
+        <h2>HTML Entities</h2>
+        <p>HTML entities are used to display reserved characters in HTML. For example, the less than symbol (<) is reserved in HTML, so if you want to display it on a webpage, you need to use the HTML entity &lt; instead. Similarly, the greater than symbol (>) is reserved, so you would use &gt; to display it.</p>
+        <p style="color: red;">Here are some common HTML entities:</p>
+         &copy; = Copy Right symbol <br>
+         &gt; = Greater than symbol <br>
+         &lt; = Less than symbol <br>
+         &amp; = Ampersand symbol <br>
+         &quot; = Double quotation mark <br>
+         &apos; = Single quotation mark <br>
+
+    </div>
+   
+</body>
+
+</html>
